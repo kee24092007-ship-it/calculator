@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newton-Raphson - Numerical Methods</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-background">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="back-link">← Back to Dashboard</a>
+    </nav>
+
+    <main class="dashboard single-method">
+        <section class="card focused-card" id="newton-card">
+            <div class="card-header">
+                <h2>Newton-Raphson</h2>
+                <span class="badge">Root Finding</span>
+            </div>
+            <div class="card-body">
+                <div class="input-group">
+                    <label for="nrFunc">Function f(x) (using Python syntax, e.g. x**2 - 4)</label>
+                    <input type="text" id="nrFunc" placeholder="e.g. x**2 - 4">
+                </div>
+                <div class="input-group">
+                    <label for="nrGuess">Initial Guess</label>
+                    <input type="number" id="nrGuess" placeholder="e.g. 3">
+                </div>
+                <button class="btn primary" onclick="newtonRaphson()">
+                    <span>Calculate Root</span>
+                    <div class="spinner" id="nrSpinner"></div>
+                </button>
+                
+                <div class="result-area" id="nrResultArea">
+                    <div class="result-value" id="nrResult"></div>
+                    <div class="chart-container">
+                        <canvas id="nrChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

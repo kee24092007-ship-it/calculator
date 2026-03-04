@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lagrange - Numerical Methods</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-background">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="back-link">← Back to Dashboard</a>
+    </nav>
+
+    <main class="dashboard single-method">
+        <section class="card focused-card" id="lagrange-card">
+            <div class="card-header">
+                <h2>Lagrange</h2>
+                <span class="badge">Interpolation</span>
+            </div>
+            <div class="card-body">
+                <div class="input-group">
+                    <label for="lx">X Values (comma separated)</label>
+                    <input type="text" id="lx" placeholder="e.g. 1, 2, 3">
+                </div>
+                <div class="input-group">
+                    <label for="ly">Y Values (comma separated)</label>
+                    <input type="text" id="ly" placeholder="e.g. 2, 4, 8">
+                </div>
+                <div class="input-group">
+                    <label for="lvalue">Target X</label>
+                    <input type="number" id="lvalue" placeholder="e.g. 2.5">
+                </div>
+                <button class="btn secondary" onclick="lagrange()">
+                     <span>Interpolate</span>
+                     <div class="spinner" id="lSpinner"></div>
+                </button>
+                <div class="result-area" id="lResultArea">
+                    <div class="result-value terminal" id="lResult"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

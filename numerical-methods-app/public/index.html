@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numerical Methods Pro</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-background">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <main class="dashboard">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>Numerical <span class="highlight">Methods</span></h1>
+            </div>
+            <p class="subtitle">Select a computational algorithm to begin</p>
+        </header>
+
+        <div class="bento-grid nav-grid">
+            <a href="newton.html" class="card method-link">
+                <div class="card-header borderless">
+                    <h2>Newton-Raphson</h2>
+                    <span class="badge">Root Finding</span>
+                </div>
+                <p class="method-desc">Find successively better approximations to the roots of a real-valued function.</p>
+                <div class="arrow-container">
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="lagrange.html" class="card method-link">
+                <div class="card-header borderless">
+                    <h2>Lagrange</h2>
+                    <span class="badge">Interpolation</span>
+                </div>
+                <p class="method-desc">Find the lowest degree polynomial that passes through a given set of points.</p>
+                <div class="arrow-container">
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="taylor.html" class="card method-link">
+                <div class="card-header borderless">
+                    <h2>Taylor Series</h2>
+                    <span class="badge">eˣ Approx</span>
+                </div>
+                <p class="method-desc">Approximate the value of eˣ using an infinite sum of terms based on its derivatives.</p>
+                <div class="arrow-container">
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+        </div>
+    </main>
+</body>
+</html>
